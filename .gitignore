@@ -1,0 +1,21 @@
+# Binaries
+bin/
+tmp/
+main
+
+# OS generated files
+.DS_Store
+
+# Databases
+engine.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Build artifacts
+*.exe
+*.test
+*.prof
+
+# Air log
+build-errors.log
